@@ -148,7 +148,7 @@ autoscaling:
 # PVC for avalanche data persistence
 persistence:
   enabled: true
-  size: 10Gi
+  size: 2000Gi
   storageClass: # use default
   accessModes:
     - ReadWriteOnce
