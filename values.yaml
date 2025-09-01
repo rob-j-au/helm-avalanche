@@ -145,7 +145,7 @@ autoscaling:
   # targetMemoryUtilizationPercentage: 80
 
 
-# PVC for lighthouse data persistence
+# PVC for avalanche data persistence
 persistence:
   enabled: true
   size: 10Gi
