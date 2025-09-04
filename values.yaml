@@ -1,4 +1,4 @@
-# Default values for plex-avalanche.
+# Default values for avalanche.
 # This is a YAML-formatted file.
 # Declare variables to be passed into your templates.
 
@@ -148,7 +148,7 @@ autoscaling:
 # PVC for avalanche data persistence
 persistence:
   enabled: true
-  size: 2000Gi
+  size: 10Gi
   storageClass: # use default
   accessModes:
     - ReadWriteOnce

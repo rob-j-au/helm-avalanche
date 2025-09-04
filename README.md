@@ -3,7 +3,7 @@
 ## Installation
 
 ```
-helm install avalanche ./helm-avalanche
+helm install --namespace blockchain avalanche ./helm-avalanche
 ```
 
 ### Chart Configuraiton
