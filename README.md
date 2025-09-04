@@ -1,5 +1,13 @@
 ### Avalanche Helm Chart
 
+## Installation
+
+```
+helm install avalanche ./helm-avalanche
+```
+
+### Chart Configuraiton
+
 Args
 
 ```
